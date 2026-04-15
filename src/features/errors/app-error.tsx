@@ -1,4 +1,3 @@
-import { relaunch } from "@tauri-apps/plugin-process";
 import { Button } from "@/components/ui/button";
 import {
   ErrorActions,
@@ -17,8 +16,8 @@ export default function AppErrorPage() {
         We know about it and we&apos;re working to fix it.
       </ErrorDescription>
       <ErrorActions>
-        <Button onClick={relaunch} size="lg">
-          Relaunch app
+        <Button onClick={() => window.location.reload()} size="lg">
+          Reload app
         </Button>
       </ErrorActions>
     </ErrorView>

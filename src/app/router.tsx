@@ -7,6 +7,10 @@ const createAppRouter = () =>
       lazy: () => import("@/app/routes/home"),
     },
     {
+      path: "/settings",
+      lazy: () => import("@/features/settings/settings-page"),
+    },
+    {
       path: "*",
       lazy: () => import("@/app/routes/not-found"),
     },
